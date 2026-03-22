@@ -1,0 +1,101 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning"],
+      "responses": ["Hello! How can I assist you today?", "Hi there! What can I help you with?"]
+    },
+
+    {
+      "tag": "order_status",
+      "patterns": ["where is my order", "track my order", "order status"],
+      "responses": ["Please provide your order ID to track your order.", "You can track your order using the tracking link sent to your email."]
+    },
+
+    {
+      "tag": "delivery_time",
+      "patterns": ["delivery time", "how long delivery", "when will my order arrive"],
+      "responses": ["Delivery usually takes 5-7 business days.", "Your order will arrive within a week."]
+    },
+
+    {
+      "tag": "payment_methods",
+      "patterns": ["payment options", "how can I pay", "payment methods"],
+      "responses": ["We accept UPI, credit cards, debit cards, and cash on delivery."]
+    },
+
+    {
+      "tag": "refund",
+      "patterns": ["refund policy", "how to get refund", "refund time"],
+      "responses": ["Refunds are processed within 5-7 working days.", "Refund will be credited to your original payment method."]
+    },
+
+    {
+      "tag": "return",
+      "patterns": ["return product", "how to return", "return policy"],
+      "responses": ["You can return products within 7 days of delivery.", "Ensure the product is unused and in original packaging."]
+    },
+
+    {
+      "tag": "cancel_order",
+      "patterns": ["cancel my order", "order cancellation"],
+      "responses": ["Orders can be cancelled before shipment.", "Go to your orders page to cancel."]
+    },
+
+    {
+      "tag": "product_info",
+      "patterns": ["product details", "tell me about product", "specifications"],
+      "responses": ["Please specify the product name for details.", "You can view product details on the product page."]
+    },
+
+    {
+      "tag": "discount",
+      "patterns": ["any offers", "discounts available", "promo code"],
+      "responses": ["Check our homepage for latest offers.", "Apply promo codes during checkout."]
+    },
+
+    {
+      "tag": "account_help",
+      "patterns": ["login issue", "forgot password", "cannot login"],
+      "responses": ["Use 'Forgot Password' to reset your password.", "Check your email for reset instructions."]
+    },
+
+    {
+      "tag": "contact_support",
+      "patterns": ["contact support", "customer care", "help"],
+      "responses": ["You can contact us at support@store.com.", "Call us at 9000000000."]
+    },
+
+    {
+      "tag": "working_hours",
+      "patterns": ["working hours", "support timing"],
+      "responses": ["Our support is available from 9 AM to 9 PM."]
+    },
+
+    {
+      "tag": "shipping_charges",
+      "patterns": ["shipping cost", "delivery charges"],
+      "responses": ["Shipping is free for orders above ₹500.", "A delivery fee of ₹50 applies below ₹500."]
+    },
+
+    {
+      "tag": "exchange",
+      "patterns": ["exchange product", "replace item"],
+      "responses": ["You can request an exchange within 7 days.", "Replacement will be processed after pickup."]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you"],
+      "responses": ["You're welcome!", "Happy to help!"]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "see you", "goodbye"],
+      "responses": ["Goodbye! Have a great day!", "See you soon!"]
+    }
+
+  ]
+}
